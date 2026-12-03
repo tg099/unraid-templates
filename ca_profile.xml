@@ -4,7 +4,9 @@ Unraid templates by tg099.
 
 **Crossfade** keeps liked songs, libraries and playlists in sync across music streaming services: one way, both ways or in groups. Self-hosted, several people per instance.
 
-Questions and bug reports: [Crossfade issues on GitHub](https://github.com/tg099/crossfade/issues). Problems with the template itself: [issues of this repository](https://github.com/tg099/unraid-templates/issues).
+**Gamestash** is a game download cache for your home network, a LanCache replacement: every game and update one PC downloads is kept on the server, the next PC gets it at LAN speed. Plus prefill for Steam, Epic, Battle.net, Riot and Ubisoft libraries, schedules, game mode and several users.
+
+Questions and bug reports: [Crossfade issues](https://github.com/tg099/crossfade/issues), [Gamestash issues](https://github.com/tg099/gamestash/issues) on GitHub. Problems with the template itself: [issues of this repository](https://github.com/tg099/unraid-templates/issues).
   </Profile>
   <Icon>https://raw.githubusercontent.com/tg099/crossfade/main/web/static/icon.png</Icon>
   <WebPage>https://github.com/tg099/unraid-templates</WebPage>

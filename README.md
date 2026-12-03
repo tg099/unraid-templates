@@ -5,6 +5,7 @@ Docker templates for [Unraid](https://unraid.net) Community Applications.
 | App | Template | Docs |
 |---|---|---|
 | [Crossfade](https://github.com/tg099/crossfade) | [templates/crossfade.xml](templates/crossfade.xml) | [Crossfade on Unraid](https://github.com/tg099/crossfade/blob/main/docs/unraid.md) |
+| [Gamestash](https://github.com/tg099/gamestash) | [templates/gamestash.xml](templates/gamestash.xml) | [Gamestash on Unraid](https://github.com/tg099/gamestash/blob/main/docs/unraid.md) |
 
 ## Install
 
@@ -22,5 +23,6 @@ the template.
 ## License
 
 The template files in this repository are under the [MIT License](LICENSE). That covers only the templates, not the
-apps they install: each app has its own license. Crossfade is source available under
-[PolyForm Strict 1.0.0 with additional permissions](https://github.com/tg099/crossfade/blob/main/LICENSE).
+apps they install: each app has its own license. Crossfade and Gamestash are source available under
+PolyForm Strict 1.0.0 with additional permissions ([Crossfade](https://github.com/tg099/crossfade/blob/main/LICENSE),
+[Gamestash](https://github.com/tg099/gamestash/blob/main/LICENSE)).
